@@ -186,6 +186,91 @@ aside {
     scale: 0.7;
 }
 
+#feed {
+    display: flex;
+    flex-direction: column;
+}
+
+.post-feed {
+    border-radius: 45px;
+    margin: 27px;
+    background: linear-gradient(to right, #340959, #440e72);
+}
+
+.post-info {
+    display: flex;
+    flex-direction: row;
+    color: whitesmoke;
+    align-items: center;
+}
+
+.pfp-post-feed {
+    width: 50px;
+    height: 50px;
+    margin: 27px 10px 10px 27px;
+}
+
+.content-post {
+    margin: 0 0 0 27px;
+    display: flex;
+    flex-direction: column;
+}
+
+.post-image {
+    border-radius: 43px;
+    width: 250px;
+    height: 250px;
+    margin-bottom: 27px;
+}
+
+.interations-post-feed {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1px;
+    margin-left: auto;
+    margin-top: 8px;
+}
+
+.like-icon {
+    margin: 27px 10px 27px 0;
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.coment-icon {
+    margin: 27px 27px 27px 0;
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.coment-icon:hover, .like-icon:hover {
+    scale: 1.1;
+}
+
+.coment-icon:active, .like-icon:active {
+    transition: 0.1s ease-in-out;
+    scale: 0.9;
+}
+
+.post-and-interations {
+    display: flex;
+    flex-direction: row;
+    width: 250px;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 100%;
+}
+
+.text-post {
+    color: whitesmoke;
+}
+
 /* essa parte mexe na parte da barra lateral*/
 
 #pf-sidebar {
