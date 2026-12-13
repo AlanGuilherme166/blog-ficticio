@@ -10,12 +10,30 @@
 <body>
     <header id="searchbar-header"> <!--aqui vai ficar o cabeçalho/barra de pesquisa APENAS-->
         <div class="searchbar">
-            <img src="images/icon-search.png" alt="icone de pesquisa">
+            <img id="src-icon" src="images/search.png" alt="icone de pesquisa">
             <input type="text" placeholder="Buscar posts, usuários...">
         </div>
     </header>
     <main id="content"> <!--aqui vai ficar o parte de conteúdo, criar posts, feed e etc-->
-
+        <div class="create-post">
+            <div class="post-input-area">
+                <img id="pfp-crt-post" src="images/no-pfp.png" alt="profile picture">
+                <textarea name="criar post" id="crt-pst" placeholder="O que você está pensando?"></textarea>
+            </div>
+            <div class="interation-crt-post">
+                <div class="icons">
+                    <img id="image-src-ico" src="images/image-src-icon.png" alt="image searcher">
+                    <img id="emoji-src-ico" src="images/emoji-src-icon.png" alt="emoji searcher">
+                </div>
+                <button id="pub-button">
+                        <img src="" alt="">
+                        publicar
+                    </button>
+            </div>
+        </div>
+        <div id="feed">
+            
+        </div>
     </main>
     <aside id="sidebar-right"> <!--aqui vai ficar a barra lateral, onde estará os seu perfil, seus posts, notificações, config e saída-->
 
